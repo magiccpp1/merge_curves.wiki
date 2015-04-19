@@ -1,7 +1,6 @@
-this program merges data fileseach data files contains number of (x,y) pairs. this program
-sums up all y value from different files. if a x value is in file 1 but not in file 2,
-this program calculates the y value for file 2 using interpolation algorithm
-each line is one dot , 
+this program merges data files, each data file contains number of (x,y) pairs. this program
+sums up y values from all files. if a x value is in file 1 but not in file 2,
+this program calculates the y value for file 2 using interpolation algorithm. 
 
 i.e.
 file data1_1.dat:
@@ -14,7 +13,7 @@ file data1_1.dat:
 
 ![](https://github.com/magiccpp1/merge_curves/blob/master/1.PNG)
 
-file dataset2:
+file dataset1_2.dat:
 
 0.8 2.0
 
