@@ -2,6 +2,8 @@ this program merges data files, each data file contains number of (x,y) pairs. t
 sums up y values from all files. if a x value is in file 1 but not in file 2,
 this program calculates the y value for file 2 using interpolation algorithm. 
 
+the number of input files is up to 8.
+
 i.e.
 file data1_1.dat:
 
